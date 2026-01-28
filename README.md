@@ -1,4 +1,9 @@
-## Hi there 👋
+## Hi, I’m Ryan 👋
+
+A Cyber Security Specialist with a background in security operations and IT support.
+
+This GitHub is used for hands-on learning, experiments, and small projects related to security and scripting.
+
 
 <!--
 **ryaanjayy/ryaanjayy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
